@@ -1,0 +1,1756 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sri Radha Krishna Interiors (SRK Interiors) | Luxury Modular Kitchens &amp; Wardrobes in Hyderabad</title>
+  <meta name="description" content="Sri Radha Krishna Interiors (SRK Interiors) in Attapur, Hyderabad — 5.0★ rated specialists in bespoke Wardrobes, Modular Kitchens, Marble TV Units &amp; Turnkey Home Interiors." />
+
+  <!-- Google Fonts: Cormorant Garamond (Luxury Display Serif) & Plus Jakarta Sans (Clean Geometric Sans) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS via CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            terracotta: {
+              DEFAULT: '#C4512C',
+              hover: '#A63F1E',
+              light: '#D96B47',
+              soft: '#F9EDE8',
+            },
+            charcoal: {
+              DEFAULT: '#4A4A4D',
+              deep: '#1E1E20',
+              espresso: '#19191B',
+              muted: '#6E6E73',
+            },
+            alabaster: '#FAF8F5',
+            sand: '#F3EDE6',
+            bronze: {
+              DEFAULT: '#B58E5B',
+              light: '#D4B483',
+            },
+          },
+          fontFamily: {
+            serif: ['"Cormorant Garamond"', 'Georgia', 'serif'],
+            sans: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif'],
+          },
+          boxShadow: {
+            'soft': '0 10px 40px -10px rgba(30, 30, 32, 0.08)',
+            'elevated': '0 20px 50px -15px rgba(30, 30, 32, 0.14)',
+            'terracotta': '0 12px 30px -8px rgba(196, 81, 44, 0.35)',
+          }
+        }
+      }
+    }
+  </script>
+
+  <!-- Custom Motion, Architectural Accents & Refinement Styles -->
+  <style>
+    :root {
+      --terracotta: #C4512C;
+      --charcoal: #4A4A4D;
+      --alabaster: #FAF8F5;
+      --bronze: #B58E5B;
+    }
+
+    body {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      background-color: #FAF8F5;
+      color: #1E1E20;
+      overflow-x: hidden;
+    }
+
+    /* Subtle Architectural Blueprint Grid Pattern */
+    .arch-grid-bg {
+      background-image:
+        linear-gradient(to right, rgba(74, 74, 77, 0.045) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(74, 74, 77, 0.045) 1px, transparent 1px);
+      background-size: 48px 48px;
+    }
+
+    /* Subtle SVG Architectural Line Draw Animation on Load */
+    .logo-draw {
+      stroke-dasharray: 220;
+      stroke-dashoffset: 220;
+      animation: drawStroke 1.5s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+    }
+    .logo-draw-delay {
+      stroke-dasharray: 220;
+      stroke-dashoffset: 220;
+      animation: drawStroke 1.5s cubic-bezier(0.22, 1, 0.36, 1) 0.25s forwards;
+    }
+    .logo-fade {
+      opacity: 0;
+      animation: fadeUpLogo 0.9s ease 0.35s forwards;
+    }
+
+    @keyframes drawStroke {
+      to {
+        stroke-dashoffset: 0;
+      }
+    }
+    @keyframes fadeUpLogo {
+      from { opacity: 0; transform: translateY(4px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    /* Scroll Reveal Motion System */
+    .reveal {
+      opacity: 0;
+      transform: translateY(28px);
+      transition: opacity 0.8s cubic-bezier(0.22, 1, 0.36, 1), transform 0.8s cubic-bezier(0.22, 1, 0.36, 1);
+      will-change: opacity, transform;
+    }
+    .reveal-left {
+      opacity: 0;
+      transform: translateX(-28px);
+      transition: opacity 0.8s cubic-bezier(0.22, 1, 0.36, 1), transform 0.8s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .reveal-right {
+      opacity: 0;
+      transform: translateX(28px);
+      transition: opacity 0.8s cubic-bezier(0.22, 1, 0.36, 1), transform 0.8s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .reveal.is-visible,
+    .reveal-left.is-visible,
+    .reveal-right.is-visible {
+      opacity: 1;
+      transform: translate(0, 0);
+    }
+
+    /* Stagger Utilities */
+    .delay-100 { transition-delay: 100ms; }
+    .delay-200 { transition-delay: 200ms; }
+    .delay-300 { transition-delay: 300ms; }
+    .delay-400 { transition-delay: 400ms; }
+
+    /* Gentle Floating Badge Motion */
+    @keyframes floatSlow {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-7px); }
+    }
+    .animate-float-slow {
+      animation: floatSlow 5.5s ease-in-out infinite;
+    }
+    .animate-float-delayed {
+      animation: floatSlow 6.5s ease-in-out 1.5s infinite;
+    }
+
+    /* WhatsApp Gentle Pulse */
+    @keyframes waPulse {
+      0% { box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.55); }
+      70% { box-shadow: 0 0 0 16px rgba(37, 211, 102, 0); }
+      100% { box-shadow: 0 0 0 0 rgba(37, 211, 102, 0); }
+    }
+    .wa-pulse {
+      animation: waPulse 2.6s infinite;
+    }
+
+    /* Frosted Glass Navbar State */
+    .navbar-scrolled {
+      background-color: rgba(250, 248, 245, 0.88);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      box-shadow: 0 4px 30px rgba(30, 30, 32, 0.06);
+      border-bottom: 1px solid rgba(74, 74, 77, 0.08);
+    }
+
+    /* Image Zoom Micro-Interaction */
+    .portfolio-img {
+      transition: transform 0.75s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .portfolio-card:hover .portfolio-img {
+      transform: scale(1.07);
+    }
+
+    /* Custom Scrollbar */
+    ::-webkit-scrollbar {
+      width: 8px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #FAF8F5;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #C4512C;
+      border-radius: 9999px;
+    }
+
+    /* Respect reduced motion preferences */
+    @media (prefers-reduced-motion: reduce) {
+      .reveal, .reveal-left, .reveal-right {
+        opacity: 1 !important;
+        transform: none !important;
+        transition: none !important;
+      }
+      .animate-float-slow, .animate-float-delayed, .wa-pulse, .logo-draw, .logo-draw-delay {
+        animation: none !important;
+        stroke-dashoffset: 0 !important;
+      }
+    }
+  </style>
+</head>
+<body class="bg-alabaster text-charcoal-deep antialiased selection:bg-terracotta selection:text-white">
+
+  <!-- ===================================================================== -->
+  <!-- 1. TOP ANNOUNCEMENT / CONTACT BAR                                     -->
+  <!-- ===================================================================== -->
+  <div class="bg-charcoal-espresso text-alabaster/90 text-xs sm:text-sm py-2.5 border-b border-white/10 relative z-50">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-wrap items-center justify-between gap-2">
+      <div class="flex flex-wrap items-center gap-x-5 gap-y-1">
+        <span class="inline-flex items-center gap-1.5">
+          <svg class="w-3.5 h-3.5 text-terracotta-light shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+          <span>Attapur, Hyderguda, Hyderabad</span>
+        </span>
+        <span class="hidden md:inline-flex items-center gap-1.5 text-alabaster/75">
+          <svg class="w-3.5 h-3.5 text-bronze shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+          <span>Mon – Sat: 9:00 AM – 6:00 PM</span>
+        </span>
+      </div>
+      <div class="flex items-center gap-4">
+        <a href="tel:+919032444522" class="inline-flex items-center gap-1.5 font-medium text-white hover:text-terracotta-light transition-colors">
+          <svg class="w-3.5 h-3.5 text-terracotta-light" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+          <span>+91 90324 44522</span>
+        </a>
+        <span class="hidden sm:inline-block text-white/25">|</span>
+        <a href="https://maps.app.goo.gl/cTGnZxSV6tP2QGxp7" target="_blank" rel="noopener noreferrer" class="hidden sm:inline-flex items-center gap-1 text-bronze-light hover:text-white transition-colors">
+          <span>5.0 ★ Google Rated</span>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===================================================================== -->
+  <!-- STICKY GLASSMORPHIC NAVIGATION BAR                                    -->
+  <!-- ===================================================================== -->
+  <header id="navbar" class="sticky top-0 z-40 transition-all duration-300 bg-alabaster/75 backdrop-blur-md border-b border-transparent">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-20">
+        <!-- Brand Logo (Custom Architectural SRK Interiors SVG) -->
+        <a href="#top" class="flex items-center gap-3 group focus:outline-none" aria-label="Sri Radha Krishna Interiors Home">
+          <svg class="h-14 w-auto" viewBox="0 0 215 108" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="SRK Interiors Architectural Logo">
+            <!-- Left Pitched Roof (Terracotta) -->
+            <polygon points="94,8 28,46 37,54 94,21" fill="#C4512C" class="logo-fade" />
+            <!-- Right Pitched Roof (Charcoal Slate) -->
+            <polygon points="97,8 164,46 156,54 97,21" fill="#4A4A4D" class="logo-fade" />
+            <!-- Extended Architectural Rafter Lines -->
+            <line x1="163" y1="45" x2="206" y2="71" stroke="#4A4A4D" stroke-width="2.4" stroke-linecap="round" class="logo-draw" />
+            <line x1="156" y1="53" x2="196" y2="77" stroke="#4A4A4D" stroke-width="2.2" stroke-linecap="round" class="logo-draw-delay" />
+            <!-- Hanging Pendant Lamp -->
+            <line x1="95.5" y1="20" x2="95.5" y2="35" stroke="#4A4A4D" stroke-width="1.6" class="logo-draw" />
+            <path d="M89 40 C89 35.5 102 35.5 102 40 Z" stroke="#4A4A4D" stroke-width="1.6" fill="none" class="logo-draw-delay" />
+            <!-- Interior Partition Lines -->
+            <line x1="95.5" y1="45" x2="95.5" y2="90" stroke="#4A4A4D" stroke-width="1.8" class="logo-draw" />
+            <line x1="114" y1="45" x2="114" y2="90" stroke="#4A4A4D" stroke-width="1.8" class="logo-draw" />
+            <line x1="114" y1="67" x2="138" y2="67" stroke="#4A4A4D" stroke-width="1.8" class="logo-draw-delay" />
+            <line x1="114" y1="81" x2="138" y2="81" stroke="#4A4A4D" stroke-width="1.8" class="logo-draw-delay" />
+            <!-- Diagonal Stair Lines -->
+            <line x1="114" y1="53" x2="128" y2="67" stroke="#4A4A4D" stroke-width="1.5" class="logo-draw-delay" />
+            <line x1="114" y1="58" x2="123" y2="67" stroke="#4A4A4D" stroke-width="1.5" class="logo-draw-delay" />
+            <!-- Minimalist Armchair -->
+            <path d="M100 63 V56 C100 53.5 109 53.5 109 56 V63 M98 59 H101 M108 59 H111 M99 63 H110 M100 63 L99 66 M109 63 L110 66" stroke="#4A4A4D" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" class="logo-fade" />
+            <!-- Potted Plant on Stand -->
+            <path d="M82 62 H89 M83 62 L81.5 66 M88 62 L89.5 66 M83.5 62 V58 H87.5 V62" stroke="#C4512C" stroke-width="1.3" stroke-linecap="round" class="logo-fade" />
+            <path d="M85.5 58 C83.5 55.5 84.5 52.5 85.5 51.5 C86.5 52.5 87.5 55.5 85.5 58 Z" stroke="#C4512C" stroke-width="1.2" fill="none" class="logo-fade" />
+            <!-- Modular Cabinet Blocks (Terracotta & Charcoal) -->
+            <rect x="75" y="67" width="17" height="11" fill="#C4512C" class="logo-fade" />
+            <rect x="75" y="80" width="17" height="11" fill="#C4512C" class="logo-fade" />
+            <rect x="96" y="67" width="17" height="11" fill="#4A4A4D" class="logo-fade" />
+            <rect x="96" y="80" width="17" height="11" fill="#4A4A4D" class="logo-fade" />
+            <!-- Architectural Ladder Structure on Right -->
+            <line x1="154" y1="22" x2="154" y2="105" stroke="#4A4A4D" stroke-width="2" class="logo-draw" />
+            <line x1="165" y1="22" x2="165" y2="105" stroke="#4A4A4D" stroke-width="2" class="logo-draw" />
+            <line x1="154" y1="62" x2="165" y2="57" stroke="#4A4A4D" stroke-width="1.6" class="logo-draw-delay" />
+            <line x1="154" y1="71" x2="165" y2="66" stroke="#4A4A4D" stroke-width="1.6" class="logo-draw-delay" />
+            <line x1="154" y1="80" x2="165" y2="75" stroke="#4A4A4D" stroke-width="1.6" class="logo-draw-delay" />
+            <line x1="154" y1="89" x2="165" y2="84" stroke="#4A4A4D" stroke-width="1.6" class="logo-draw-delay" />
+            <!-- Base Architectural Floor Line -->
+            <line x1="95" y1="91" x2="186" y2="91" stroke="#4A4A4D" stroke-width="2" class="logo-draw" />
+            <!-- Wordmark: SRK & INTERIORS -->
+            <text x="26" y="90" font-family="'Plus Jakarta Sans', sans-serif" font-weight="700" font-size="22" fill="#4A4A4D" letter-spacing="1.5">SRK</text>
+            <text x="27" y="104" font-family="'Plus Jakarta Sans', sans-serif" font-weight="400" font-size="13.5" fill="#C4512C" letter-spacing="4.2">INTERIORS</text>
+          </svg>
+        </a>
+
+        <!-- Desktop Navigation Links -->
+        <nav class="hidden lg:flex items-center gap-7 text-sm font-medium text-charcoal">
+          <a href="#about" class="hover:text-terracotta transition-colors">About</a>
+          <a href="#specialties" class="hover:text-terracotta transition-colors">Specialties</a>
+          <a href="#portfolio" class="hover:text-terracotta transition-colors">Portfolio</a>
+          <a href="#estimator" class="hover:text-terracotta transition-colors">Estimator</a>
+          <a href="#process" class="hover:text-terracotta transition-colors">Process</a>
+          <a href="#reviews" class="hover:text-terracotta transition-colors">Reviews</a>
+          <a href="#contact" class="hover:text-terracotta transition-colors">Contact</a>
+        </nav>
+
+        <!-- Desktop CTA & Mobile Menu Trigger -->
+        <div class="flex items-center gap-3">
+          <a href="#contact" class="hidden sm:inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-terracotta hover:bg-terracotta-hover text-white text-sm font-medium shadow-terracotta transition-all duration-300 hover:-translate-y-0.5">
+            <span>Book Free Consultation</span>
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3"/></svg>
+          </a>
+          <button id="mobile-menu-btn" type="button" class="lg:hidden p-2.5 rounded-xl border border-charcoal/15 text-charcoal-deep hover:bg-sand transition-colors" aria-label="Open Navigation Menu" aria-expanded="false">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"/></svg>
+          </button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Slide-Over Navigation Drawer -->
+  <div id="mobile-drawer" class="fixed inset-0 z-50 hidden" aria-hidden="true">
+    <div id="mobile-drawer-backdrop" class="absolute inset-0 bg-charcoal-espresso/60 backdrop-blur-sm opacity-0 transition-opacity duration-300"></div>
+    <div id="mobile-drawer-panel" class="absolute right-0 top-0 bottom-0 w-80 max-w-[85vw] bg-alabaster shadow-2xl translate-x-full transition-transform duration-300 flex flex-col justify-between p-6">
+      <div>
+        <div class="flex items-center justify-between pb-5 border-b border-charcoal/10">
+          <div>
+            <p class="font-serif text-xl font-semibold text-terracotta leading-none">Sri Radha Krishna</p>
+            <p class="text-xs uppercase tracking-[0.2em] text-charcoal mt-1">SRK Interiors</p>
+          </div>
+          <button id="mobile-menu-close" type="button" class="p-2 rounded-xl hover:bg-sand text-charcoal-deep" aria-label="Close Menu">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/></svg>
+          </button>
+        </div>
+        <nav class="mt-6 flex flex-col gap-1">
+          <a href="#about" class="mobile-nav-link px-3 py-3 rounded-xl text-base font-medium text-charcoal-deep hover:bg-terracotta-soft hover:text-terracotta transition-colors">About Us</a>
+          <a href="#specialties" class="mobile-nav-link px-3 py-3 rounded-xl text-base font-medium text-charcoal-deep hover:bg-terracotta-soft hover:text-terracotta transition-colors">Our Specialties</a>
+          <a href="#portfolio" class="mobile-nav-link px-3 py-3 rounded-xl text-base font-medium text-charcoal-deep hover:bg-terracotta-soft hover:text-terracotta transition-colors">Portfolio Gallery</a>
+          <a href="#estimator" class="mobile-nav-link px-3 py-3 rounded-xl text-base font-medium text-charcoal-deep hover:bg-terracotta-soft hover:text-terracotta transition-colors">Cost Estimator</a>
+          <a href="#process" class="mobile-nav-link px-3 py-3 rounded-xl text-base font-medium text-charcoal-deep hover:bg-terracotta-soft hover:text-terracotta transition-colors">Design Process</a>
+          <a href="#reviews" class="mobile-nav-link px-3 py-3 rounded-xl text-base font-medium text-charcoal-deep hover:bg-terracotta-soft hover:text-terracotta transition-colors">5.0 ★ Reviews</a>
+          <a href="#contact" class="mobile-nav-link px-3 py-3 rounded-xl text-base font-medium text-charcoal-deep hover:bg-terracotta-soft hover:text-terracotta transition-colors">Contact Studio</a>
+        </nav>
+      </div>
+      <div class="space-y-3 pt-5 border-t border-charcoal/10">
+        <a href="tel:+919032444522" class="flex items-center justify-center gap-2 w-full py-3 rounded-full border border-charcoal/20 text-charcoal-deep font-medium text-sm hover:bg-sand transition-colors">
+          <span>Call +91 90324 44522</span>
+        </a>
+        <a href="#contact" class="mobile-nav-link flex items-center justify-center gap-2 w-full py-3 rounded-full bg-terracotta text-white font-medium text-sm shadow-terracotta">
+          <span>Book Free Consultation</span>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===================================================================== -->
+  <!-- 2. EDITORIAL HERO SECTION                                             -->
+  <!-- ===================================================================== -->
+  <section id="top" class="relative overflow-hidden arch-grid-bg pt-10 pb-20 lg:pt-16 lg:pb-28">
+    <!-- Signature Diagonal Corner Motif (Inspired by SRK Brand Card) -->
+    <div class="pointer-events-none absolute -top-10 -left-16 w-48 h-48 sm:w-64 sm:h-64 overflow-hidden opacity-90" aria-hidden="true">
+      <div class="w-72 h-24 bg-terracotta -rotate-45 transform -translate-x-12 translate-y-4"></div>
+      <div class="w-72 h-3 bg-charcoal -rotate-45 transform -translate-x-8 translate-y-2"></div>
+    </div>
+    <div class="pointer-events-none absolute -bottom-16 -right-16 w-56 h-56 overflow-hidden opacity-25 hidden lg:block" aria-hidden="true">
+      <div class="w-72 h-20 bg-terracotta -rotate-45 transform translate-x-6 translate-y-24"></div>
+      <div class="w-72 h-3 bg-charcoal -rotate-45 transform translate-x-2 translate-y-20"></div>
+    </div>
+
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-10 items-center">
+
+        <!-- Left Editorial Copy -->
+        <div class="lg:col-span-6 space-y-6 reveal">
+          <!-- Eyebrow Trust Pill -->
+          <div class="inline-flex items-center gap-2.5 px-4 py-1.5 rounded-full bg-white border border-terracotta/20 shadow-sm">
+            <span class="flex items-center text-amber-500 text-sm" aria-hidden="true">★★★★★</span>
+            <span class="text-xs sm:text-sm font-medium text-charcoal-deep">5.0 Rated by 130+ Homeowners in Hyderabad</span>
+          </div>
+
+          <!-- Brand Display Title -->
+          <div class="space-y-3">
+            <h1 class="font-serif text-4xl sm:text-5xl lg:text-6xl font-semibold text-charcoal-deep leading-[1.08] tracking-tight">
+              <span class="text-terracotta italic font-semibold">Sri Radha Krishna</span>
+              <span class="block text-charcoal-deep mt-1">Interiors</span>
+            </h1>
+            <p class="font-serif text-xl sm:text-2xl text-charcoal italic">
+              “A Trendy Luxury Of Design, Beauty &amp; Quality”
+            </p>
+          </div>
+
+          <p class="text-base sm:text-lg text-charcoal-muted leading-relaxed max-w-xl">
+            Attapur’s trusted interior design studio crafting bespoke <strong class="text-charcoal-deep font-semibold">Wardrobes</strong>, precision-engineered <strong class="text-charcoal-deep font-semibold">Modular Kitchens</strong>, marble-accented entertainment walls, and turnkey home interiors across Greater Hyderabad.
+          </p>
+
+          <!-- Primary & Secondary CTAs -->
+          <div class="flex flex-wrap items-center gap-4 pt-2">
+            <a href="#estimator" class="inline-flex items-center justify-center gap-2.5 px-7 py-3.5 rounded-full bg-terracotta hover:bg-terracotta-hover text-white font-medium text-sm sm:text-base shadow-terracotta transition-all duration-300 hover:-translate-y-0.5">
+              <span>Get a Free Estimate</span>
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13 7l5 5m0 0l-5 5m5-5H6"/></svg>
+            </a>
+            <a href="#portfolio" class="inline-flex items-center justify-center gap-2 px-7 py-3.5 rounded-full bg-white hover:bg-sand text-charcoal-deep border border-charcoal/15 font-medium text-sm sm:text-base shadow-sm transition-all duration-300 hover:-translate-y-0.5">
+              <span>Explore Our Work</span>
+            </a>
+          </div>
+
+          <!-- Direct WhatsApp Consultation Shortcut -->
+          <div class="pt-2 flex flex-wrap items-center gap-x-6 gap-y-2 text-sm text-charcoal-muted">
+            <a href="https://wa.me/919032444522?text=Hello%20SRK%20Interiors%2C%20I%20would%20like%20to%20book%20a%20free%20interior%20design%20consultation." target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 font-medium text-charcoal-deep hover:text-terracotta transition-colors">
+              <span class="w-2.5 h-2.5 rounded-full bg-emerald-500"></span>
+              <span>Chat directly on WhatsApp (+91 90324 44522)</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Right Hero Architectural Showcase -->
+        <div class="lg:col-span-6 relative reveal-right delay-200">
+          <div class="relative grid grid-cols-12 gap-4 items-end">
+            <!-- Primary Large Interior Showcase -->
+            <div class="col-span-8 relative rounded-3xl overflow-hidden shadow-elevated border-4 border-white aspect-[4/5]">
+              <img
+                src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=900&q=85"
+                onerror="this.onerror=null;this.src='https://placehold.co/800x1000/4A4A4D/FAF8F5?text=Luxury+Modular+Interiors';"
+                alt="Luxury contemporary living and kitchen interior by SRK Interiors"
+                class="w-full h-full object-cover"
+              />
+              <div class="absolute inset-0 bg-gradient-to-t from-charcoal-espresso/55 via-transparent to-transparent"></div>
+              <div class="absolute bottom-4 left-4 right-4 text-white">
+                <p class="text-[11px] uppercase tracking-[0.2em] text-bronze-light font-semibold">Signature Craft</p>
+                <p class="font-serif text-lg sm:text-xl leading-snug">Bespoke Modular Kitchens &amp; Living Walls</p>
+              </div>
+            </div>
+
+            <!-- Secondary Stacked Architectural Images -->
+            <div class="col-span-4 space-y-4">
+              <div class="rounded-2xl overflow-hidden shadow-soft border-4 border-white aspect-[3/4]">
+                <img
+                  src="https://images.unsplash.com/photo-1556911220-bff31c812dba?auto=format&fit=crop&w=600&q=85"
+                  onerror="this.onerror=null;this.src='https://placehold.co/600x800/C4512C/FAF8F5?text=Modular+Kitchen';"
+                  alt="Precision Modular Kitchen design"
+                  class="w-full h-full object-cover"
+                />
+              </div>
+              <div class="rounded-2xl overflow-hidden shadow-soft border-4 border-white aspect-square">
+                <img
+                  src="https://images.unsplash.com/photo-1595526114035-0d45ed16cfbf?auto=format&fit=crop&w=600&q=85"
+                  onerror="this.onerror=null;this.src='https://placehold.co/600x600/B58E5B/FAF8F5?text=Custom+Wardrobes';"
+                  alt="Custom Wardrobe and Bedroom Interior"
+                  class="w-full h-full object-cover"
+                />
+              </div>
+            </div>
+          </div>
+
+          <!-- Floating Glassmorphic Badge 1 (Top Right) -->
+          <div class="hidden sm:flex items-center gap-3 absolute -top-5 right-4 bg-white/90 backdrop-blur-md px-4 py-3 rounded-2xl shadow-elevated border border-white animate-float-slow">
+            <div class="w-10 h-10 rounded-xl bg-terracotta-soft flex items-center justify-center text-terracotta font-serif font-bold text-lg">
+              5.0
+            </div>
+            <div>
+              <p class="text-xs font-bold text-charcoal-deep">Google Verified</p>
+              <p class="text-[11px] text-charcoal-muted">130+ Five-Star Reviews</p>
+            </div>
+          </div>
+
+          <!-- Floating Glassmorphic Badge 2 (Bottom Left) -->
+          <div class="hidden sm:flex items-center gap-3 absolute -bottom-6 -left-4 bg-charcoal-espresso/95 backdrop-blur-md text-white px-4 py-3 rounded-2xl shadow-elevated border border-white/10 animate-float-delayed">
+            <div class="w-9 h-9 rounded-xl bg-terracotta flex items-center justify-center shrink-0">
+              <svg class="w-5 h-5 text-white" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+            </div>
+            <div>
+              <p class="text-xs font-semibold">Custom Woodwork</p>
+              <p class="text-[11px] text-alabaster/70">Bronze Glass &amp; Marble Finishes</p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- 3. TRUST & LEGACY METRICS STRIP                                       -->
+  <!-- ===================================================================== -->
+  <section class="bg-charcoal-espresso text-white py-12 border-y border-white/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-2 lg:grid-cols-4 gap-8 text-center lg:text-left">
+        <div class="reveal">
+          <div class="flex items-baseline justify-center lg:justify-start gap-1">
+            <span class="font-serif text-4xl sm:text-5xl font-semibold text-terracotta-light counter" data-target="5.0" data-decimals="1">0.0</span>
+            <span class="text-bronze-light text-2xl">★</span>
+          </div>
+          <p class="text-sm font-medium text-white mt-1">Perfect Google Rating</p>
+          <p class="text-xs text-alabaster/60 mt-0.5">Consistently top-rated in Attapur</p>
+        </div>
+
+        <div class="reveal delay-100">
+          <div class="flex items-baseline justify-center lg:justify-start gap-0.5">
+            <span class="font-serif text-4xl sm:text-5xl font-semibold text-white counter" data-target="130" data-decimals="0">0</span>
+            <span class="font-serif text-3xl text-terracotta-light font-semibold">+</span>
+          </div>
+          <p class="text-sm font-medium text-white mt-1">Verified 5-Star Reviews</p>
+          <p class="text-xs text-alabaster/60 mt-0.5">Happy families across Hyderabad</p>
+        </div>
+
+        <div class="reveal delay-200">
+          <div class="flex items-baseline justify-center lg:justify-start gap-0.5">
+            <span class="font-serif text-4xl sm:text-5xl font-semibold text-white counter" data-target="100" data-decimals="0">0</span>
+            <span class="font-serif text-3xl text-bronze-light font-semibold">%</span>
+          </div>
+          <p class="text-sm font-medium text-white mt-1">Custom Woodwork &amp; Finish</p>
+          <p class="text-xs text-alabaster/60 mt-0.5">Tailored to your floor plan</p>
+        </div>
+
+        <div class="reveal delay-300">
+          <div class="font-serif text-3xl sm:text-4xl font-semibold text-bronze-light leading-tight pt-1">
+            Attapur &amp; Beyond
+          </div>
+          <p class="text-sm font-medium text-white mt-1.5">Serving Greater Hyderabad</p>
+          <p class="text-xs text-alabaster/60 mt-0.5">Hyderguda · Upperpally · Jubilee Hills</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- 4. ABOUT & BRAND PHILOSOPHY SECTION                                   -->
+  <!-- ===================================================================== -->
+  <section id="about" class="py-20 lg:py-28 bg-alabaster relative">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-center">
+
+        <!-- Left Architectural Visual Frame -->
+        <div class="lg:col-span-5 relative reveal-left">
+          <div class="relative rounded-3xl overflow-hidden shadow-elevated border-4 border-white aspect-[4/5]">
+            <img
+              src="https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=900&q=85"
+              onerror="this.onerror=null;this.src='https://placehold.co/800x1000/4A4A4D/FAF8F5?text=SRK+Design+Philosophy';"
+              alt="Serene contemporary living room interior"
+              class="w-full h-full object-cover"
+            />
+          </div>
+          <!-- Bronze & Terracotta Decorative Offset Frame -->
+          <div class="hidden sm:block absolute -bottom-5 -right-5 w-44 h-44 rounded-3xl border-2 border-terracotta/40 -z-10"></div>
+          <div class="absolute bottom-6 left-6 right-6 bg-white/95 backdrop-blur-md p-5 rounded-2xl shadow-soft border border-charcoal/5">
+            <p class="font-serif italic text-lg text-charcoal-deep leading-snug">
+              “They treated our home as if it were their very own — spotless finishing and honest pricing.”
+            </p>
+            <p class="text-xs font-semibold uppercase tracking-wider text-terracotta mt-2">— Verified Attapur Homeowner</p>
+          </div>
+        </div>
+
+        <!-- Right Brand Philosophy Story -->
+        <div class="lg:col-span-7 space-y-6 reveal-right">
+          <div class="inline-flex items-center gap-3">
+            <span class="h-[2px] w-10 bg-terracotta"></span>
+            <span class="text-xs font-semibold uppercase tracking-[0.22em] text-terracotta">Our Heritage &amp; Philosophy</span>
+          </div>
+
+          <h2 class="font-serif text-3xl sm:text-4xl lg:text-5xl font-semibold text-charcoal-deep leading-[1.15]">
+            Where Sacred Harmony Meets <span class="italic text-terracotta">Modern Modular Precision</span>
+          </h2>
+
+          <p class="text-base text-charcoal-muted leading-relaxed">
+            Inspired by the timeless grace and warmth of <strong class="text-charcoal-deep font-semibold">Sri Radha Krishna</strong>, our studio believes a home is more than walls and cabinetry—it is a sanctuary of serenity, beauty, and belonging.
+          </p>
+
+          <p class="text-base text-charcoal-muted leading-relaxed">
+            Led with personal dedication by <strong class="text-charcoal-deep font-semibold">Prasanth and our skilled craftsmen</strong> in Hyderguda, Attapur, we approach every project with an uncommon promise: we treat your home as our own. From selecting moisture-resistant plywood and soft-close German hardware to aligning every bronze-framed glass shutter and marble vein, we never compromise on finish or transparency.
+          </p>
+
+          <!-- Key Pillars -->
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-3">
+            <div class="p-5 rounded-2xl bg-white border border-charcoal/8 shadow-sm hover:border-terracotta/30 transition-colors">
+              <div class="w-10 h-10 rounded-xl bg-terracotta-soft text-terracotta flex items-center justify-center mb-3">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/></svg>
+              </div>
+              <h3 class="font-serif text-xl font-semibold text-charcoal-deep">Personal Accountability</h3>
+              <p class="text-sm text-charcoal-muted mt-1">Direct supervision from first sketch to final handover—zero subcontracting shortcuts.</p>
+            </div>
+
+            <div class="p-5 rounded-2xl bg-white border border-charcoal/8 shadow-sm hover:border-terracotta/30 transition-colors">
+              <div class="w-10 h-10 rounded-xl bg-sand text-bronze flex items-center justify-center mb-3">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+              </div>
+              <h3 class="font-serif text-xl font-semibold text-charcoal-deep">Honest, Clear Pricing</h3>
+              <p class="text-sm text-charcoal-muted mt-1">Itemized quotes with premium materials and zero hidden costs, tailored to your budget.</p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- 5. CORE SPECIALTIES SECTION (SIGNATURE SERVICES)                      -->
+  <!-- ===================================================================== -->
+  <section id="specialties" class="py-20 lg:py-28 bg-sand/70 border-y border-charcoal/8">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <!-- Section Heading -->
+      <div class="max-w-2xl mx-auto text-center space-y-3 reveal">
+        <span class="text-xs font-semibold uppercase tracking-[0.24em] text-terracotta">Signature Craftsmanship</span>
+        <h2 class="font-serif text-3xl sm:text-4xl lg:text-5xl font-semibold text-charcoal-deep">
+          Specialized In <span class="italic text-terracotta">Wardrobes, Kitchens</span> &amp; Turnkey Homes
+        </h2>
+        <p class="text-charcoal-muted text-sm sm:text-base">
+          Every millimeter is engineered for Indian living—blending effortless storage, moisture resistance, and timeless architectural aesthetics.
+        </p>
+      </div>
+
+      <!-- 4 Interactive Specialty Cards -->
+      <div class="mt-14 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+        <!-- Card 1: Modular Kitchens -->
+        <article class="group bg-white rounded-3xl p-6 border border-charcoal/8 shadow-soft hover:shadow-elevated hover:-translate-y-1.5 transition-all duration-300 flex flex-col justify-between reveal">
+          <div>
+            <div class="w-12 h-12 rounded-2xl bg-terracotta-soft text-terracotta flex items-center justify-center mb-5 group-hover:bg-terracotta group-hover:text-white transition-colors duration-300">
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.7" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 10h18M4 6h16a1 1 0 011 1v11a1 1 0 01-1 1H4a1 1 0 01-1-1V7a1 1 0 011-1zm4 4v9m8-9v9"/></svg>
+            </div>
+            <span class="text-[11px] font-semibold uppercase tracking-widest text-bronze">Our Flagship</span>
+            <h3 class="font-serif text-2xl font-semibold text-charcoal-deep mt-1">Modular Kitchens</h3>
+            <p class="text-sm text-charcoal-muted mt-3 leading-relaxed">
+              L-shaped, U-shaped, Island &amp; Parallel kitchens crafted with BWP marine ply, acrylic/PU finishes, tall pantry units, and soft-close channels.
+            </p>
+          </div>
+          <div class="mt-6 pt-4 border-t border-charcoal/8 flex items-center justify-between text-xs font-semibold text-terracotta">
+            <span>Custom Ergonomics</span>
+            <a href="#estimator" class="inline-flex items-center gap-1 group-hover:translate-x-1 transition-transform">Estimate →</a>
+          </div>
+        </article>
+
+        <!-- Card 2: Bespoke Wardrobes -->
+        <article class="group bg-white rounded-3xl p-6 border border-charcoal/8 shadow-soft hover:shadow-elevated hover:-translate-y-1.5 transition-all duration-300 flex flex-col justify-between reveal delay-100">
+          <div>
+            <div class="w-12 h-12 rounded-2xl bg-terracotta-soft text-terracotta flex items-center justify-center mb-5 group-hover:bg-terracotta group-hover:text-white transition-colors duration-300">
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.7" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 3h14a1 1 0 011 1v16a1 1 0 01-1 1H5a1 1 0 01-1-1V4a1 1 0 011-1zm7 0v18M9 11v2m6-2v2"/></svg>
+            </div>
+            <span class="text-[11px] font-semibold uppercase tracking-widest text-bronze">Our Flagship</span>
+            <h3 class="font-serif text-2xl font-semibold text-charcoal-deep mt-1">Bespoke Wardrobes</h3>
+            <p class="text-sm text-charcoal-muted mt-3 leading-relaxed">
+              Floor-to-ceiling sliding, hinged, and walk-in wardrobes with fluted bronze glass, matte laminates, integrated sensor LEDs, and loft storage.
+            </p>
+          </div>
+          <div class="mt-6 pt-4 border-t border-charcoal/8 flex items-center justify-between text-xs font-semibold text-terracotta">
+            <span>Max Space Utility</span>
+            <a href="#estimator" class="inline-flex items-center gap-1 group-hover:translate-x-1 transition-transform">Estimate →</a>
+          </div>
+        </article>
+
+        <!-- Card 3: Marble & Bronze TV Units -->
+        <article class="group bg-white rounded-3xl p-6 border border-charcoal/8 shadow-soft hover:shadow-elevated hover:-translate-y-1.5 transition-all duration-300 flex flex-col justify-between reveal delay-200">
+          <div>
+            <div class="w-12 h-12 rounded-2xl bg-terracotta-soft text-terracotta flex items-center justify-center mb-5 group-hover:bg-terracotta group-hover:text-white transition-colors duration-300">
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.7" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9.75 17L9 20l-1 1h8l-1-1-.75-3M3 13h18M5 17h14a2 2 0 002-2V5a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
+            </div>
+            <span class="text-[11px] font-semibold uppercase tracking-widest text-bronze">Living Focal Point</span>
+            <h3 class="font-serif text-2xl font-semibold text-charcoal-deep mt-1">Marble &amp; Glass TV Units</h3>
+            <p class="text-sm text-charcoal-muted mt-3 leading-relaxed">
+              Inspired by our signature veined-marble display walls paired with warm bronze-framed tinted glass cabinets, concealed wiring, and floating consoles.
+            </p>
+          </div>
+          <div class="mt-6 pt-4 border-t border-charcoal/8 flex items-center justify-between text-xs font-semibold text-terracotta">
+            <span>Signature Look</span>
+            <a href="#portfolio" class="inline-flex items-center gap-1 group-hover:translate-x-1 transition-transform">View Work →</a>
+          </div>
+        </article>
+
+        <!-- Card 4: Full Home & Pooja Interiors -->
+        <article class="group bg-white rounded-3xl p-6 border border-charcoal/8 shadow-soft hover:shadow-elevated hover:-translate-y-1.5 transition-all duration-300 flex flex-col justify-between reveal delay-300">
+          <div>
+            <div class="w-12 h-12 rounded-2xl bg-terracotta-soft text-terracotta flex items-center justify-center mb-5 group-hover:bg-terracotta group-hover:text-white transition-colors duration-300">
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.7" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6"/></svg>
+            </div>
+            <span class="text-[11px] font-semibold uppercase tracking-widest text-bronze">End-to-End</span>
+            <h3 class="font-serif text-2xl font-semibold text-charcoal-deep mt-1">Turnkey Home &amp; Pooja</h3>
+            <p class="text-sm text-charcoal-muted mt-3 leading-relaxed">
+              Complete 2BHK, 3BHK &amp; Villa interiors including serene Pooja mandirs, crockery units, cove false ceilings, foyer partitions, and lighting.
+            </p>
+          </div>
+          <div class="mt-6 pt-4 border-t border-charcoal/8 flex items-center justify-between text-xs font-semibold text-terracotta">
+            <span>Ready-to-Move</span>
+            <a href="#contact" class="inline-flex items-center gap-1 group-hover:translate-x-1 transition-transform">Consult →</a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- 6. FILTERABLE PORTFOLIO GALLERY WITH LIGHTBOX MODAL                   -->
+  <!-- ===================================================================== -->
+  <section id="portfolio" class="py-20 lg:py-28 bg-alabaster">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <!-- Header & Filter Tabs -->
+      <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 reveal">
+        <div class="space-y-2 max-w-xl">
+          <span class="text-xs font-semibold uppercase tracking-[0.24em] text-terracotta">Curated Portfolio</span>
+          <h2 class="font-serif text-3xl sm:text-4xl lg:text-5xl font-semibold text-charcoal-deep">
+            Crafted Homes Across <span class="italic text-terracotta">Hyderabad</span>
+          </h2>
+        </div>
+
+        <!-- Category Filter Buttons -->
+        <div id="portfolio-filters" class="flex flex-wrap gap-2" role="tablist" aria-label="Portfolio Categories">
+          <button type="button" data-filter="all" class="filter-btn active px-4 py-2 rounded-full text-xs sm:text-sm font-medium transition-all bg-terracotta text-white shadow-terracotta">All Projects</button>
+          <button type="button" data-filter="kitchen" class="filter-btn px-4 py-2 rounded-full text-xs sm:text-sm font-medium transition-all bg-white text-charcoal border border-charcoal/12 hover:border-terracotta/40">Modular Kitchens</button>
+          <button type="button" data-filter="wardrobe" class="filter-btn px-4 py-2 rounded-full text-xs sm:text-sm font-medium transition-all bg-white text-charcoal border border-charcoal/12 hover:border-terracotta/40">Wardrobes</button>
+          <button type="button" data-filter="living" class="filter-btn px-4 py-2 rounded-full text-xs sm:text-sm font-medium transition-all bg-white text-charcoal border border-charcoal/12 hover:border-terracotta/40">Living &amp; TV Units</button>
+          <button type="button" data-filter="bedroom" class="filter-btn px-4 py-2 rounded-full text-xs sm:text-sm font-medium transition-all bg-white text-charcoal border border-charcoal/12 hover:border-terracotta/40">Bedrooms &amp; Pooja</button>
+        </div>
+      </div>
+
+      <!-- Portfolio Grid (Rendered & Managed via JS for clean Lightbox sync) -->
+      <div id="portfolio-grid" class="mt-12 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-7">
+        <!-- Populated dynamically by JavaScript -->
+      </div>
+    </div>
+  </section>
+
+  <!-- Interactive Lightbox Modal -->
+  <div id="lightbox-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 sm:p-6 bg-charcoal-espresso/85 backdrop-blur-md" role="dialog" aria-modal="true" aria-labelledby="lightbox-title">
+    <div class="relative w-full max-w-4xl bg-white rounded-3xl overflow-hidden shadow-2xl grid grid-cols-1 md:grid-cols-12">
+      <button id="lightbox-close" type="button" class="absolute top-4 right-4 z-10 w-10 h-10 rounded-full bg-white/90 hover:bg-terracotta hover:text-white text-charcoal-deep flex items-center justify-center shadow-md transition-colors" aria-label="Close Project Preview">
+        <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/></svg>
+      </button>
+
+      <div class="md:col-span-7 bg-charcoal-espresso aspect-[4/3] md:aspect-auto">
+        <img id="lightbox-img" src="" alt="" class="w-full h-full object-cover" />
+      </div>
+
+      <div class="md:col-span-5 p-6 sm:p-8 flex flex-col justify-between bg-alabaster">
+        <div class="space-y-4">
+          <div class="flex items-center gap-2">
+            <span id="lightbox-category" class="px-3 py-1 rounded-full bg-terracotta-soft text-terracotta text-xs font-semibold"></span>
+            <span id="lightbox-location" class="text-xs font-medium text-charcoal-muted"></span>
+          </div>
+          <h3 id="lightbox-title" class="font-serif text-2xl sm:text-3xl font-semibold text-charcoal-deep leading-tight"></h3>
+          <p id="lightbox-desc" class="text-sm text-charcoal-muted leading-relaxed"></p>
+
+          <div class="pt-3 border-t border-charcoal/10">
+            <p class="text-[11px] uppercase tracking-widest font-semibold text-bronze mb-2">Materials &amp; Finishes</p>
+            <p id="lightbox-specs" class="text-sm font-medium text-charcoal-deep"></p>
+          </div>
+        </div>
+
+        <div class="pt-6 mt-6 border-t border-charcoal/10 flex flex-col gap-2.5">
+          <a id="lightbox-whatsapp" href="#" target="_blank" rel="noopener noreferrer" class="w-full py-3 rounded-full bg-terracotta hover:bg-terracotta-hover text-white text-sm font-medium text-center shadow-terracotta transition-colors">
+            Request Similar Design on WhatsApp
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===================================================================== -->
+  <!-- 7. INTERACTIVE INTERIOR COST & SPACE ESTIMATOR                        -->
+  <!-- ===================================================================== -->
+  <section id="estimator" class="py-20 lg:py-28 bg-charcoal-espresso text-white relative overflow-hidden">
+    <!-- Subtle Warm Glow Backdrop -->
+    <div class="pointer-events-none absolute top-0 right-0 w-96 h-96 bg-terracotta/15 rounded-full blur-3xl -translate-y-1/2 translate-x-1/3" aria-hidden="true"></div>
+
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+      <div class="max-w-2xl space-y-3 reveal">
+        <span class="text-xs font-semibold uppercase tracking-[0.24em] text-terracotta-light">Instant Budget Planner</span>
+        <h2 class="font-serif text-3xl sm:text-4xl lg:text-5xl font-semibold text-white">
+          Interactive Interior <span class="italic text-bronze-light">Cost Estimator</span>
+        </h2>
+        <p class="text-alabaster/70 text-sm sm:text-base">
+          Select your home configuration, desired woodwork scope, and finish tier to get a transparent ballpark estimate for Hyderabad.
+        </p>
+      </div>
+
+      <div class="mt-12 grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+        <!-- Left Controls Panel -->
+        <div class="lg:col-span-7 bg-white/5 border border-white/10 rounded-3xl p-6 sm:p-8 space-y-8 backdrop-blur-sm reveal">
+          <!-- Step 1: Property Type -->
+          <div>
+            <label class="block text-xs uppercase tracking-[0.2em] text-bronze-light font-semibold mb-3">1. Select Property Type</label>
+            <div class="grid grid-cols-2 sm:grid-cols-4 gap-3" id="est-property-group">
+              <button type="button" data-prop="single" class="est-prop-btn px-3 py-3 rounded-2xl border border-white/15 text-sm font-medium text-alabaster/80 hover:border-terracotta-light transition-all">Single Room</button>
+              <button type="button" data-prop="2bhk" class="est-prop-btn active px-3 py-3 rounded-2xl border border-terracotta bg-terracotta text-white text-sm font-medium shadow-terracotta transition-all">2 BHK Flat</button>
+              <button type="button" data-prop="3bhk" class="est-prop-btn px-3 py-3 rounded-2xl border border-white/15 text-sm font-medium text-alabaster/80 hover:border-terracotta-light transition-all">3 BHK Flat</button>
+              <button type="button" data-prop="villa" class="est-prop-btn px-3 py-3 rounded-2xl border border-white/15 text-sm font-medium text-alabaster/80 hover:border-terracotta-light transition-all">4 BHK / Villa</button>
+            </div>
+          </div>
+
+          <!-- Step 2: Scope of Work (Multi-Select) -->
+          <div>
+            <label class="block text-xs uppercase tracking-[0.2em] text-bronze-light font-semibold mb-3">2. Choose Scope of Woodwork</label>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3" id="est-scope-group">
+              <label class="est-scope-card flex items-center gap-3 p-3.5 rounded-2xl border border-terracotta bg-terracotta/15 cursor-pointer transition-all">
+                <input type="checkbox" value="kitchen" checked class="est-scope-cb accent-terracotta w-4 h-4 rounded" />
+                <div>
+                  <p class="text-sm font-medium text-white">Modular Kitchen</p>
+                  <p class="text-xs text-alabaster/60">Base, wall cabinets &amp; soft-close</p>
+                </div>
+              </label>
+
+              <label class="est-scope-card flex items-center gap-3 p-3.5 rounded-2xl border border-terracotta bg-terracotta/15 cursor-pointer transition-all">
+                <input type="checkbox" value="wardrobes" checked class="est-scope-cb accent-terracotta w-4 h-4 rounded" />
+                <div>
+                  <p class="text-sm font-medium text-white">Bespoke Wardrobes</p>
+                  <p class="text-xs text-alabaster/60">Sliding or hinged + lofts</p>
+                </div>
+              </label>
+
+              <label class="est-scope-card flex items-center gap-3 p-3.5 rounded-2xl border border-white/15 bg-white/[0.02] cursor-pointer transition-all">
+                <input type="checkbox" value="tvunit" class="est-scope-cb accent-terracotta w-4 h-4 rounded" />
+                <div>
+                  <p class="text-sm font-medium text-white">Marble TV &amp; Crockery Unit</p>
+                  <p class="text-xs text-alabaster/60">Bronze glass &amp; marble panel</p>
+                </div>
+              </label>
+
+              <label class="est-scope-card flex items-center gap-3 p-3.5 rounded-2xl border border-white/15 bg-white/[0.02] cursor-pointer transition-all">
+                <input type="checkbox" value="fullhome" class="est-scope-cb accent-terracotta w-4 h-4 rounded" />
+                <div>
+                  <p class="text-sm font-medium text-white">Pooja Unit &amp; False Ceiling</p>
+                  <p class="text-xs text-alabaster/60">Cove lighting &amp; mandir craft</p>
+                </div>
+              </label>
+            </div>
+          </div>
+
+          <!-- Step 3: Finish Tier -->
+          <div>
+            <label class="block text-xs uppercase tracking-[0.2em] text-bronze-light font-semibold mb-3">3. Select Finish Tier</label>
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-3" id="est-tier-group">
+              <button type="button" data-tier="essential" class="est-tier-btn text-left p-4 rounded-2xl border border-white/15 hover:border-terracotta-light transition-all">
+                <p class="text-sm font-semibold text-white">Essential Matte</p>
+                <p class="text-xs text-alabaster/60 mt-1">Commercial ply &amp; 1mm matte laminate</p>
+              </button>
+
+              <button type="button" data-tier="signature" class="est-tier-btn active text-left p-4 rounded-2xl border border-terracotta bg-terracotta/20 transition-all">
+                <p class="text-sm font-semibold text-white">Signature Acrylic</p>
+                <p class="text-xs text-alabaster/75 mt-1">BWP ply, glossy acrylic &amp; Hettich/Ebco</p>
+              </button>
+
+              <button type="button" data-tier="luxury" class="est-tier-btn text-left p-4 rounded-2xl border border-white/15 hover:border-terracotta-light transition-all">
+                <p class="text-sm font-semibold text-white">Luxury Veneer &amp; Glass</p>
+                <p class="text-xs text-alabaster/60 mt-1">PU polish, bronze fluted glass &amp; marble</p>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Live Estimate Output Card -->
+        <div class="lg:col-span-5 bg-alabaster text-charcoal-deep rounded-3xl p-6 sm:p-8 shadow-elevated reveal-right delay-200">
+          <div class="flex items-center justify-between border-b border-charcoal/10 pb-4">
+            <div>
+              <p class="text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">Estimated Investment</p>
+              <p id="est-summary-label" class="text-sm text-charcoal-muted mt-0.5">2 BHK Flat · Signature Acrylic</p>
+            </div>
+            <span class="px-3 py-1 rounded-full bg-terracotta-soft text-terracotta text-xs font-semibold">INR (₹)</span>
+          </div>
+
+          <div class="py-7 text-center border-b border-charcoal/10">
+            <p id="est-price-range" class="font-serif text-4xl sm:text-5xl font-bold text-charcoal-deep tracking-tight">
+              ₹4.2L – ₹5.4L
+            </p>
+            <p class="text-xs text-charcoal-muted mt-2">
+              Estimated Timeline: <strong id="est-timeline" class="text-charcoal-deep">4 – 6 Weeks</strong> · Includes design &amp; installation
+            </p>
+          </div>
+
+          <ul class="py-5 space-y-2.5 text-sm text-charcoal">
+            <li class="flex items-center gap-2.5">
+              <span class="w-5 h-5 rounded-full bg-terracotta-soft text-terracotta flex items-center justify-center text-xs font-bold">✓</span>
+              <span>Free site measurement in Hyderabad</span>
+            </li>
+            <li class="flex items-center gap-2.5">
+              <span class="w-5 h-5 rounded-full bg-terracotta-soft text-terracotta flex items-center justify-center text-xs font-bold">✓</span>
+              <span>3D design visualization &amp; material swatches</span>
+            </li>
+            <li class="flex items-center gap-2.5">
+              <span class="w-5 h-5 rounded-full bg-terracotta-soft text-terracotta flex items-center justify-center text-xs font-bold">✓</span>
+              <span>Transparent itemized quotation with zero hidden fees</span>
+            </li>
+          </ul>
+
+          <div class="space-y-3 pt-2">
+            <a id="est-whatsapp-btn" href="#" target="_blank" rel="noopener noreferrer" class="flex items-center justify-center gap-2 w-full py-3.5 rounded-full bg-terracotta hover:bg-terracotta-hover text-white font-medium text-sm shadow-terracotta transition-all">
+              <span>Send Estimate via WhatsApp</span>
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3"/></svg>
+            </a>
+            <button id="est-prefill-btn" type="button" class="w-full py-3 rounded-full border border-charcoal/20 hover:bg-sand text-charcoal-deep font-medium text-sm transition-colors">
+              Request Exact Quote via Form
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- 8. OUR 4-STEP DESIGN & EXECUTION PROCESS                              -->
+  <!-- ===================================================================== -->
+  <section id="process" class="py-20 lg:py-28 bg-alabaster">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="max-w-2xl mx-auto text-center space-y-3 reveal">
+        <span class="text-xs font-semibold uppercase tracking-[0.24em] text-terracotta">Seamless Journey</span>
+        <h2 class="font-serif text-3xl sm:text-4xl lg:text-5xl font-semibold text-charcoal-deep">
+          From Vision to <span class="italic text-terracotta">Spotless Handover</span>
+        </h2>
+        <p class="text-sm sm:text-base text-charcoal-muted">
+          A clear, structured 4-step workflow designed to keep your home interior journey stress-free and on schedule.
+        </p>
+      </div>
+
+      <!-- Horizontal Timeline (Desktop) / Vertical (Mobile) -->
+      <div class="mt-16 relative">
+        <!-- Connecting Line (Desktop) -->
+        <div class="hidden lg:block absolute top-10 left-[10%] right-[10%] h-[2px] bg-gradient-to-r from-terracotta/20 via-terracotta/60 to-terracotta/20" aria-hidden="true"></div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+          <!-- Step 01 -->
+          <div class="relative bg-white rounded-3xl p-6 border border-charcoal/8 shadow-soft reveal">
+            <div class="w-14 h-14 rounded-2xl bg-terracotta text-white font-serif text-2xl font-bold flex items-center justify-center shadow-terracotta mb-5">
+              01
+            </div>
+            <h3 class="font-serif text-2xl font-semibold text-charcoal-deep">Consultation &amp; Site Visit</h3>
+            <p class="text-sm text-charcoal-muted mt-2.5 leading-relaxed">
+              We visit your home in Hyderabad, take exact laser measurements, understand your family’s lifestyle, and align on your budget.
+            </p>
+          </div>
+
+          <!-- Step 02 -->
+          <div class="relative bg-white rounded-3xl p-6 border border-charcoal/8 shadow-soft reveal delay-100">
+            <div class="w-14 h-14 rounded-2xl bg-charcoal-deep text-white font-serif text-2xl font-bold flex items-center justify-center shadow-md mb-5">
+              02
+            </div>
+            <h3 class="font-serif text-2xl font-semibold text-charcoal-deep">3D Design &amp; Materials</h3>
+            <p class="text-sm text-charcoal-muted mt-2.5 leading-relaxed">
+              Explore tailored layouts, laminates, bronze glass, and marble accents before a single plank is cut.
+            </p>
+          </div>
+
+          <!-- Step 03 -->
+          <div class="relative bg-white rounded-3xl p-6 border border-charcoal/8 shadow-soft reveal delay-200">
+            <div class="w-14 h-14 rounded-2xl bg-terracotta text-white font-serif text-2xl font-bold flex items-center justify-center shadow-terracotta mb-5">
+              03
+            </div>
+            <h3 class="font-serif text-2xl font-semibold text-charcoal-deep">Precision Woodwork</h3>
+            <p class="text-sm text-charcoal-muted mt-2.5 leading-relaxed">
+              Our experienced carpenters execute crisp edge-banding, seamless joints, and factory-grade finishing under direct supervision.
+            </p>
+          </div>
+
+          <!-- Step 04 -->
+          <div class="relative bg-white rounded-3xl p-6 border border-charcoal/8 shadow-soft reveal delay-300">
+            <div class="w-14 h-14 rounded-2xl bg-bronze text-white font-serif text-2xl font-bold flex items-center justify-center shadow-md mb-5">
+              04
+            </div>
+            <h3 class="font-serif text-2xl font-semibold text-charcoal-deep">On-Time Handover</h3>
+            <p class="text-sm text-charcoal-muted mt-2.5 leading-relaxed">
+              Deep quality inspection of every hinge, drawer, and light followed by a sparkling-clean handover and reliable aftercare.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- 9. VERIFIED CLIENT TESTIMONIALS (5.0 ★ GOOGLE REVIEWS)                -->
+  <!-- ===================================================================== -->
+  <section id="reviews" class="py-20 lg:py-28 bg-sand/70 border-y border-charcoal/8">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 reveal">
+        <div class="space-y-2 max-w-xl">
+          <span class="text-xs font-semibold uppercase tracking-[0.24em] text-terracotta">Client Love</span>
+          <h2 class="font-serif text-3xl sm:text-4xl lg:text-5xl font-semibold text-charcoal-deep">
+            Rated <span class="text-terracotta">5.0 ★</span> by 130+ Families
+          </h2>
+        </div>
+        <a href="https://maps.app.goo.gl/cTGnZxSV6tP2QGxp7" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-white border border-charcoal/15 text-sm font-medium text-charcoal-deep hover:border-terracotta hover:text-terracotta transition-colors shadow-sm self-start md:self-auto">
+          <span>Read All 130+ Google Reviews</span>
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
+        </a>
+      </div>
+
+      <!-- Testimonials Grid -->
+      <div class="mt-12 grid grid-cols-1 md:grid-cols-3 gap-7">
+        <!-- Review 1 -->
+        <article class="bg-white rounded-3xl p-7 border border-charcoal/8 shadow-soft flex flex-col justify-between reveal">
+          <div>
+            <div class="flex items-center justify-between mb-4">
+              <div class="flex text-terracotta text-base tracking-wider" aria-label="5 out of 5 stars">★★★★★</div>
+              <span class="text-[11px] font-semibold uppercase tracking-wider text-charcoal-muted">Google Review</span>
+            </div>
+            <p class="font-serif text-xl text-charcoal-deep leading-relaxed italic">
+              “Prasanth took our interior project as his own house. The wardrobe finishing, modular kitchen fittings, and attention to every corner exceeded our expectations.”
+            </p>
+          </div>
+          <div class="mt-6 pt-4 border-t border-charcoal/8 flex items-center gap-3">
+            <div class="w-10 h-10 rounded-full bg-terracotta-soft text-terracotta font-serif font-bold flex items-center justify-center">RK</div>
+            <div>
+              <p class="text-sm font-semibold text-charcoal-deep">Ramesh &amp; Kavitha</p>
+              <p class="text-xs text-charcoal-muted">3 BHK Turnkey · Attapur</p>
+            </div>
+          </div>
+        </article>
+
+        <!-- Review 2 -->
+        <article class="bg-white rounded-3xl p-7 border border-charcoal/8 shadow-soft flex flex-col justify-between reveal delay-100">
+          <div>
+            <div class="flex items-center justify-between mb-4">
+              <div class="flex text-terracotta text-base tracking-wider" aria-label="5 out of 5 stars">★★★★★</div>
+              <span class="text-[11px] font-semibold uppercase tracking-wider text-charcoal-muted">Google Review</span>
+            </div>
+            <p class="font-serif text-xl text-charcoal-deep leading-relaxed italic">
+              “Superior woodwork quality and spotless finishing at the best pricing in Attapur. Our marble-backed TV unit and bronze glass cabinets get compliments from every guest.”
+            </p>
+          </div>
+          <div class="mt-6 pt-4 border-t border-charcoal/8 flex items-center gap-3">
+            <div class="w-10 h-10 rounded-full bg-sand text-charcoal-deep font-serif font-bold flex items-center justify-center">SR</div>
+            <div>
+              <p class="text-sm font-semibold text-charcoal-deep">Srinivas Reddy</p>
+              <p class="text-xs text-charcoal-muted">Living &amp; Kitchen · Hyderguda</p>
+            </div>
+          </div>
+        </article>
+
+        <!-- Review 3 -->
+        <article class="bg-white rounded-3xl p-7 border border-charcoal/8 shadow-soft flex flex-col justify-between reveal delay-200">
+          <div>
+            <div class="flex items-center justify-between mb-4">
+              <div class="flex text-terracotta text-base tracking-wider" aria-label="5 out of 5 stars">★★★★★</div>
+              <span class="text-[11px] font-semibold uppercase tracking-wider text-charcoal-muted">Google Review</span>
+            </div>
+            <p class="font-serif text-xl text-charcoal-deep leading-relaxed italic">
+              “Delivered right on schedule with zero compromise on plywood grade or hardware. Truly the most dependable team for wardrobes and modular kitchens in Hyderabad.”
+            </p>
+          </div>
+          <div class="mt-6 pt-4 border-t border-charcoal/8 flex items-center gap-3">
+            <div class="w-10 h-10 rounded-full bg-terracotta-soft text-terracotta font-serif font-bold flex items-center justify-center">AP</div>
+            <div>
+              <p class="text-sm font-semibold text-charcoal-deep">Ananya &amp; Pranav</p>
+              <p class="text-xs text-charcoal-muted">Full Home Interiors · Upperpally</p>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- 10. CONTACT, STUDIO LOCATION & CONSULTATION FORM                      -->
+  <!-- ===================================================================== -->
+  <section id="contact" class="py-20 lg:py-28 bg-alabaster">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
+
+        <!-- Left Studio Info & Map -->
+        <div class="lg:col-span-5 space-y-6 reveal-left">
+          <div class="space-y-2">
+            <span class="text-xs font-semibold uppercase tracking-[0.24em] text-terracotta">Visit Our Studio</span>
+            <h2 class="font-serif text-3xl sm:text-4xl font-semibold text-charcoal-deep">
+              Let’s Design Your <span class="italic text-terracotta">Dream Space</span>
+            </h2>
+            <p class="text-sm sm:text-base text-charcoal-muted">
+              Drop by our Attapur studio or schedule a complimentary on-site visit anywhere in Hyderabad.
+            </p>
+          </div>
+
+          <div class="space-y-4 bg-white p-6 rounded-3xl border border-charcoal/8 shadow-soft">
+            <!-- Address -->
+            <div class="flex items-start gap-4">
+              <div class="w-10 h-10 rounded-xl bg-terracotta-soft text-terracotta flex items-center justify-center shrink-0 mt-0.5">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+              </div>
+              <div>
+                <p class="text-xs font-semibold uppercase tracking-wider text-charcoal-muted">Studio Address</p>
+                <p class="text-sm font-medium text-charcoal-deep mt-0.5 leading-relaxed">
+                  Sirimalle Nagar, Hyderguda, Srimallenagar Colony, Attapur, Upperpally, Telangana 500048
+                </p>
+              </div>
+            </div>
+
+            <!-- Phone -->
+            <div class="flex items-start gap-4 pt-3 border-t border-charcoal/8">
+              <div class="w-10 h-10 rounded-xl bg-terracotta-soft text-terracotta flex items-center justify-center shrink-0">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+              </div>
+              <div>
+                <p class="text-xs font-semibold uppercase tracking-wider text-charcoal-muted">Phone &amp; WhatsApp</p>
+                <a href="tel:+919032444522" class="text-base font-semibold text-charcoal-deep hover:text-terracotta transition-colors">
+                  +91 90324 44522 <span class="text-xs font-normal text-charcoal-muted">(090324 44522)</span>
+                </a>
+              </div>
+            </div>
+
+            <!-- Hours -->
+            <div class="flex items-start gap-4 pt-3 border-t border-charcoal/8">
+              <div class="w-10 h-10 rounded-xl bg-sand text-bronze flex items-center justify-center shrink-0">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+              </div>
+              <div>
+                <p class="text-xs font-semibold uppercase tracking-wider text-charcoal-muted">Working Hours</p>
+                <p class="text-sm font-medium text-charcoal-deep mt-0.5">Monday – Saturday: 9:00 AM – 6:00 PM</p>
+                <p class="text-xs text-charcoal-muted">Sunday: Closed</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Embedded Map Card + Directions CTA -->
+          <div class="rounded-3xl overflow-hidden border border-charcoal/10 shadow-soft bg-white">
+            <iframe
+              title="Sri Radha Krishna Interiors Attapur Location Map"
+              src="https://maps.google.com/maps?q=Sri+Radha+Krishna+Interiors,+Sirimalle+Nagar,+Hyderguda,+Attapur,+Telangana+500048&t=&z=15&ie=UTF8&iwloc=&output=embed"
+              class="w-full h-72 md:h-80 border-0"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              allowfullscreen
+            ></iframe>
+            <div class="p-4 flex items-center justify-between bg-white">
+              <span class="text-xs font-medium text-charcoal-muted">9C89+69 Hyderguda, Ambience Fort</span>
+              <a href="https://maps.app.goo.gl/cTGnZxSV6tP2QGxp7" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 text-xs font-semibold text-terracotta hover:text-terracotta-hover">
+                <span>Get Directions</span>
+                <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Consultation Form -->
+        <div class="lg:col-span-7 bg-white rounded-3xl p-6 sm:p-10 border border-charcoal/8 shadow-elevated reveal-right">
+          <h3 class="font-serif text-2xl sm:text-3xl font-semibold text-charcoal-deep">Book Your Free Home Consultation</h3>
+          <p class="text-sm text-charcoal-muted mt-1">Share your requirements below and our design team will reach out within a few hours.</p>
+
+          <form id="consultation-form" class="mt-7 space-y-5">
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+              <div>
+                <label for="client-name" class="block text-xs font-semibold uppercase tracking-wider text-charcoal mb-1.5">Full Name *</label>
+                <input id="client-name" type="text" required placeholder="e.g., Arjun Rao" class="w-full px-4 py-3 rounded-xl bg-alabaster border border-charcoal/15 text-sm focus:outline-none focus:border-terracotta focus:ring-2 focus:ring-terracotta/15 transition-all" />
+              </div>
+              <div>
+                <label for="client-phone" class="block text-xs font-semibold uppercase tracking-wider text-charcoal mb-1.5">Phone / WhatsApp *</label>
+                <input id="client-phone" type="tel" required placeholder="+91 98XXX XXXXX" class="w-full px-4 py-3 rounded-xl bg-alabaster border border-charcoal/15 text-sm focus:outline-none focus:border-terracotta focus:ring-2 focus:ring-terracotta/15 transition-all" />
+              </div>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+              <div>
+                <label for="client-location" class="block text-xs font-semibold uppercase tracking-wider text-charcoal mb-1.5">Property Location</label>
+                <input id="client-location" type="text" placeholder="e.g., Attapur, Rajendranagar, Jubilee Hills" class="w-full px-4 py-3 rounded-xl bg-alabaster border border-charcoal/15 text-sm focus:outline-none focus:border-terracotta focus:ring-2 focus:ring-terracotta/15 transition-all" />
+              </div>
+              <div>
+                <label for="client-service" class="block text-xs font-semibold uppercase tracking-wider text-charcoal mb-1.5">Primary Requirement</label>
+                <select id="client-service" class="w-full px-4 py-3 rounded-xl bg-alabaster border border-charcoal/15 text-sm focus:outline-none focus:border-terracotta focus:ring-2 focus:ring-terracotta/15 transition-all">
+                  <option value="Full Home Interiors">Full Home Interiors (2BHK / 3BHK / Villa)</option>
+                  <option value="Modular Kitchen">Modular Kitchen</option>
+                  <option value="Bespoke Wardrobes">Bespoke Wardrobes</option>
+                  <option value="TV Unit & Living Wall">Marble &amp; Glass TV Unit</option>
+                  <option value="Pooja Unit & Woodwork">Pooja Unit &amp; Custom Woodwork</option>
+                </select>
+              </div>
+            </div>
+
+            <div>
+              <label for="client-message" class="block text-xs font-semibold uppercase tracking-wider text-charcoal mb-1.5">Project Details / Notes</label>
+              <textarea id="client-message" rows="4" placeholder="Tell us about your apartment size, possession date, or preferred style..." class="w-full px-4 py-3 rounded-xl bg-alabaster border border-charcoal/15 text-sm focus:outline-none focus:border-terracotta focus:ring-2 focus:ring-terracotta/15 transition-all resize-none"></textarea>
+            </div>
+
+            <div class="flex flex-col sm:flex-row items-center gap-4 pt-2">
+              <button type="submit" class="w-full sm:w-auto flex-1 py-3.5 px-8 rounded-full bg-terracotta hover:bg-terracotta-hover text-white font-medium text-sm sm:text-base shadow-terracotta transition-all duration-300 hover:-translate-y-0.5">
+                Confirm Free Consultation
+              </button>
+              <a href="https://wa.me/919032444522?text=Hello%20SRK%20Interiors%2C%20I%20would%20like%20to%20discuss%20my%20home%20interior%20project." target="_blank" rel="noopener noreferrer" class="w-full sm:w-auto py-3.5 px-6 rounded-full border border-charcoal/20 hover:bg-sand text-charcoal-deep font-medium text-sm text-center transition-colors">
+                WhatsApp Instead
+              </a>
+            </div>
+          </form>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Custom Confirmation Toast / Modal (No alert() used) -->
+  <div id="form-success-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-charcoal-espresso/75 backdrop-blur-sm" role="dialog" aria-modal="true">
+    <div class="bg-white rounded-3xl max-w-md w-full p-8 text-center shadow-2xl space-y-4">
+      <div class="w-16 h-16 rounded-full bg-terracotta-soft text-terracotta mx-auto flex items-center justify-center">
+        <svg class="w-8 h-8" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+      </div>
+      <h3 class="font-serif text-3xl font-semibold text-charcoal-deep">Consultation Requested</h3>
+      <p id="form-success-text" class="text-sm text-charcoal-muted leading-relaxed">
+        Thank you! Our team at Sri Radha Krishna Interiors will contact you shortly to schedule your free site visit.
+      </p>
+      <div class="pt-2 flex flex-col gap-2.5">
+        <a id="form-success-wa" href="https://wa.me/919032444522" target="_blank" rel="noopener noreferrer" class="w-full py-3 rounded-full bg-terracotta hover:bg-terracotta-hover text-white font-medium text-sm shadow-terracotta transition-colors">
+          Send Details on WhatsApp Now
+        </a>
+        <button id="form-success-close" type="button" class="w-full py-2.5 rounded-full text-sm font-medium text-charcoal hover:bg-sand transition-colors">
+          Return to Website
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===================================================================== -->
+  <!-- 11. PREMIUM FOOTER                                                    -->
+  <!-- ===================================================================== -->
+  <footer class="bg-charcoal-espresso text-alabaster/80 pt-16 pb-10 border-t border-white/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-10 pb-12 border-b border-white/10">
+
+        <!-- Brand Column -->
+        <div class="lg:col-span-4 space-y-4">
+          <div class="flex items-center gap-3">
+            <!-- Light Variant of SRK Architectural SVG Logo -->
+            <svg class="h-14 w-auto" viewBox="0 0 215 108" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="SRK Interiors Logo">
+              <polygon points="94,8 28,46 37,54 94,21" fill="#C4512C" />
+              <polygon points="97,8 164,46 156,54 97,21" fill="#E5E5E7" />
+              <line x1="163" y1="45" x2="206" y2="71" stroke="#E5E5E7" stroke-width="2.2" stroke-linecap="round" />
+              <line x1="156" y1="53" x2="196" y2="77" stroke="#E5E5E7" stroke-width="2" stroke-linecap="round" />
+              <line x1="95.5" y1="20" x2="95.5" y2="35" stroke="#E5E5E7" stroke-width="1.5" />
+              <path d="M89 40 C89 35.5 102 35.5 102 40 Z" stroke="#E5E5E7" stroke-width="1.5" fill="none" />
+              <rect x="75" y="67" width="17" height="11" fill="#C4512C" />
+              <rect x="75" y="80" width="17" height="11" fill="#C4512C" />
+              <rect x="96" y="67" width="17" height="11" fill="#9A9A9E" />
+              <rect x="96" y="80" width="17" height="11" fill="#9A9A9E" />
+              <line x1="154" y1="22" x2="154" y2="105" stroke="#E5E5E7" stroke-width="1.8" />
+              <line x1="165" y1="22" x2="165" y2="105" stroke="#E5E5E7" stroke-width="1.8" />
+              <line x1="95" y1="91" x2="186" y2="91" stroke="#E5E5E7" stroke-width="1.8" />
+              <text x="26" y="90" font-family="'Plus Jakarta Sans', sans-serif" font-weight="700" font-size="22" fill="#FFFFFF" letter-spacing="1.5">SRK</text>
+              <text x="27" y="104" font-family="'Plus Jakarta Sans', sans-serif" font-weight="400" font-size="13.5" fill="#D96B47" letter-spacing="4.2">INTERIORS</text>
+            </svg>
+          </div>
+          <p class="font-serif italic text-lg text-bronze-light">
+            “A Trendy Luxury Of Design, Beauty &amp; Quality”
+          </p>
+          <p class="text-xs text-alabaster/60 leading-relaxed max-w-xs">
+            Sri Radha Krishna Interiors — Crafting bespoke wardrobes, modular kitchens, and complete home interiors with 5.0★ client trust in Hyderabad.
+          </p>
+        </div>
+
+        <!-- Quick Links -->
+        <div class="lg:col-span-2 space-y-3">
+          <h4 class="text-xs font-semibold uppercase tracking-[0.2em] text-white">Explore</h4>
+          <ul class="space-y-2 text-sm">
+            <li><a href="#about" class="hover:text-terracotta-light transition-colors">About Studio</a></li>
+            <li><a href="#specialties" class="hover:text-terracotta-light transition-colors">Specialties</a></li>
+            <li><a href="#portfolio" class="hover:text-terracotta-light transition-colors">Portfolio</a></li>
+            <li><a href="#estimator" class="hover:text-terracotta-light transition-colors">Cost Estimator</a></li>
+            <li><a href="#reviews" class="hover:text-terracotta-light transition-colors">5.0 ★ Reviews</a></li>
+          </ul>
+        </div>
+
+        <!-- Service Areas -->
+        <div class="lg:col-span-3 space-y-3">
+          <h4 class="text-xs font-semibold uppercase tracking-[0.2em] text-white">Service Areas</h4>
+          <ul class="space-y-2 text-sm text-alabaster/70">
+            <li>Attapur &amp; Hyderguda</li>
+            <li>Upperpally &amp; Rajendranagar</li>
+            <li>Mehdipatnam &amp; Tolichowki</li>
+            <li>Jubilee Hills &amp; Banjara Hills</li>
+            <li>Gachibowli &amp; Greater Hyderabad</li>
+          </ul>
+        </div>
+
+        <!-- Direct Contact -->
+        <div class="lg:col-span-3 space-y-3">
+          <h4 class="text-xs font-semibold uppercase tracking-[0.2em] text-white">Contact Studio</h4>
+          <p class="text-sm text-alabaster/70 leading-relaxed">
+            Sirimalle Nagar, Hyderguda, Srimallenagar Colony, Attapur, Upperpally, Telangana 500048
+          </p>
+          <p class="text-sm font-semibold text-white">
+            <a href="tel:+919032444522" class="hover:text-terracotta-light transition-colors">+91 90324 44522</a>
+          </p>
+          <p class="text-xs text-alabaster/60">Mon – Sat: 9:00 AM – 6:00 PM</p>
+        </div>
+      </div>
+
+      <div class="pt-7 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-alabaster/50">
+        <p>© <span id="footer-year"></span> Sri Radha Krishna Interiors (SRK Interiors). All rights reserved.</p>
+        <p class="text-center sm:text-right">
+          This website is designed and developed by
+          <a
+            href="https://codevoper.com"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="font-semibold text-bronze-light hover:text-terracotta-light hover:underline underline-offset-4 transition-colors"
+          >CODEVOPER.COM</a>
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp Action Button -->
+  <a
+    href="https://wa.me/919032444522?text=Hello%20SRK%20Interiors%2C%20I%20would%20like%20to%20enquire%20about%20interior%20design%20services."
+    target="_blank"
+    rel="noopener noreferrer"
+    aria-label="Chat with SRK Interiors on WhatsApp"
+    class="fixed bottom-5 right-5 z-40 w-14 h-14 rounded-full bg-[#25D366] hover:bg-[#1ebe5d] text-white flex items-center justify-center shadow-xl wa-pulse transition-transform hover:scale-105"
+  >
+    <svg class="w-7 h-7 fill-current" viewBox="0 0 24 24" aria-hidden="true"><path d="M12.031 2C6.51 2 2.02 6.49 2.02 12.01c0 1.76.46 3.48 1.33 4.99L2 22l5.15-1.35a9.95 9.95 0 004.88 1.27h.01c5.52 0 10.01-4.49 10.01-10.01S17.55 2 12.03 2zm5.82 14.15c-.25.7-1.43 1.34-1.99 1.42-.52.08-1.18.11-1.9-.12-.44-.14-1.01-.33-1.74-.65-3.06-1.32-5.06-4.42-5.21-4.63-.15-.2-1.24-1.65-1.24-3.15s.78-2.23 1.06-2.54c.28-.3.61-.38.81-.38.2 0 .41.01.59.01.19.01.45-.07.7.54.25.61.87 2.12.95 2.27.08.15.13.33.03.53-.1.2-.15.33-.3.51-.15.18-.32.4-.46.53-.15.15-.31.32-.13.62.18.3.79 1.3 1.7 2.11 1.17 1.04 2.15 1.36 2.45 1.51.3.15.48.13.66-.08.18-.2.76-.89.96-1.19.2-.3.41-.25.68-.15.28.1 1.77.84 2.07.99.3.15.51.23.58.35.08.13.08.73-.17 1.43z"/></svg>
+  </a>
+
+  <!-- ===================================================================== -->
+  <!-- INTERACTIVE JAVASCRIPT LOGIC                                          -->
+  <!-- ===================================================================== -->
+  <script>
+    (function () {
+      'use strict';
+
+      // Set dynamic footer year
+      const yearEl = document.getElementById('footer-year');
+      if (yearEl) yearEl.textContent = new Date().getFullYear();
+
+      /* ------------------------------------------------------------------- */
+      /* 1. STICKY FROSTED-GLASS NAVBAR ON SCROLL                            */
+      /* ------------------------------------------------------------------- */
+      const navbar = document.getElementById('navbar');
+      const handleScroll = () => {
+        if (window.scrollY > 24) {
+          navbar.classList.add('navbar-scrolled');
+        } else {
+          navbar.classList.remove('navbar-scrolled');
+        }
+      };
+      window.addEventListener('scroll', handleScroll, { passive: true });
+      handleScroll();
+
+      /* ------------------------------------------------------------------- */
+      /* 2. MOBILE SLIDE-OVER NAVIGATION DRAWER                              */
+      /* ------------------------------------------------------------------- */
+      const mobileBtn = document.getElementById('mobile-menu-btn');
+      const mobileClose = document.getElementById('mobile-menu-close');
+      const mobileDrawer = document.getElementById('mobile-drawer');
+      const mobileBackdrop = document.getElementById('mobile-drawer-backdrop');
+      const mobilePanel = document.getElementById('mobile-drawer-panel');
+      const mobileLinks = document.querySelectorAll('.mobile-nav-link');
+
+      const openDrawer = () => {
+        mobileDrawer.classList.remove('hidden');
+        mobileBtn.setAttribute('aria-expanded', 'true');
+        requestAnimationFrame(() => {
+          mobileBackdrop.classList.remove('opacity-0');
+          mobilePanel.classList.remove('translate-x-full');
+        });
+      };
+
+      const closeDrawer = () => {
+        mobileBackdrop.classList.add('opacity-0');
+        mobilePanel.classList.add('translate-x-full');
+        mobileBtn.setAttribute('aria-expanded', 'false');
+        setTimeout(() => {
+          mobileDrawer.classList.add('hidden');
+        }, 300);
+      };
+
+      mobileBtn.addEventListener('click', openDrawer);
+      mobileClose.addEventListener('click', closeDrawer);
+      mobileBackdrop.addEventListener('click', closeDrawer);
+      mobileLinks.forEach((link) => link.addEventListener('click', closeDrawer));
+
+      /* ------------------------------------------------------------------- */
+      /* 3. SCROLL REVEAL & ANIMATED NUMBER COUNTERS                         */
+      /* ------------------------------------------------------------------- */
+      const revealEls = document.querySelectorAll('.reveal, .reveal-left, .reveal-right');
+      const revealObserver = new IntersectionObserver(
+        (entries) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              entry.target.classList.add('is-visible');
+              revealObserver.unobserve(entry.target);
+            }
+          });
+        },
+        { threshold: 0.12, rootMargin: '0px 0px -40px 0px' }
+      );
+      revealEls.forEach((el) => revealObserver.observe(el));
+
+      // Animated Counters
+      const counterEls = document.querySelectorAll('.counter');
+      const animateCounter = (el) => {
+        const target = parseFloat(el.dataset.target);
+        const decimals = parseInt(el.dataset.decimals || '0', 10);
+        const duration = 1400;
+        const startTime = performance.now();
+
+        const tick = (now) => {
+          const progress = Math.min((now - startTime) / duration, 1);
+          const eased = 1 - Math.pow(1 - progress, 3);
+          const current = target * eased;
+          el.textContent = current.toFixed(decimals);
+          if (progress < 1) {
+            requestAnimationFrame(tick);
+          } else {
+            el.textContent = target.toFixed(decimals);
+          }
+        };
+        requestAnimationFrame(tick);
+      };
+
+      const counterObserver = new IntersectionObserver(
+        (entries) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              animateCounter(entry.target);
+              counterObserver.unobserve(entry.target);
+            }
+          });
+        },
+        { threshold: 0.4 }
+      );
+      counterEls.forEach((el) => counterObserver.observe(el));
+
+      /* ------------------------------------------------------------------- */
+      /* 4. PORTFOLIO DATA, FILTERING & LIGHTBOX MODAL                       */
+      /* ------------------------------------------------------------------- */
+      const portfolioProjects = [
+        {
+          id: 1,
+          category: 'kitchen',
+          categoryLabel: 'Modular Kitchens',
+          title: 'Warm Sand & Walnut L-Shaped Kitchen',
+          location: 'Attapur, Hyderabad',
+          specs: 'BWP Marine Ply · Matte Acrylic Shutters · Hettich Soft-Close · Quartz Countertop',
+          desc: 'A bright, clutter-free L-shaped modular kitchen engineered with a tall pantry pull-out, concealed chimney ducting, and warm under-cabinet strip lighting.',
+          image: 'https://images.unsplash.com/photo-1556911220-bff31c812dba?auto=format&fit=crop&w=900&q=85',
+          fallback: 'https://placehold.co/800x600/C4512C/FAF8F5?text=Modular+Kitchen'
+        },
+        {
+          id: 2,
+          category: 'living',
+          categoryLabel: 'Living & TV Units',
+          title: 'Veined Marble & Bronze Glass TV Wall',
+          location: 'Hyderguda, Attapur',
+          specs: 'Statuario Marble Sheet · Bronze-Framed Tinted Glass · Warm LED Backlighting',
+          desc: 'Inspired by our signature display walls: book-matched veined marble backdrop framed by bronze aluminum glass vitrines and a sleek floating console.',
+          image: 'https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=900&q=85',
+          fallback: 'https://placehold.co/800x600/4A4A4D/FAF8F5?text=Marble+TV+Unit'
+        },
+        {
+          id: 3,
+          category: 'wardrobe',
+          categoryLabel: 'Wardrobes',
+          title: 'Floor-to-Ceiling Fluted Glass Wardrobe',
+          location: 'Upperpally, Hyderabad',
+          specs: 'HDHMR Board · Charcoal Matte Laminate · Tinted Bronze Profile Doors · Sensor LEDs',
+          desc: 'A spacious master bedroom wardrobe featuring seamless loft storage, dedicated saree & jewelry organizers, and internal motion-activated warm lights.',
+          image: 'https://images.unsplash.com/photo-1595526114035-0d45ed16cfbf?auto=format&fit=crop&w=900&q=85',
+          fallback: 'https://placehold.co/800x600/B58E5B/FAF8F5?text=Bespoke+Wardrobe'
+        },
+        {
+          id: 4,
+          category: 'kitchen',
+          categoryLabel: 'Modular Kitchens',
+          title: 'Contemporary Island & Crockery Kitchen',
+          location: 'Jubilee Hills, Hyderabad',
+          specs: 'High-Gloss Acrylic · Built-in Oven Tower · Cutlery Organizers · Granite Island',
+          desc: 'An open-plan social kitchen pairing deep charcoal lower drawers with crisp alabaster overheads and a matching dining crockery display unit.',
+          image: 'https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=900&q=85',
+          fallback: 'https://placehold.co/800x600/C4512C/FAF8F5?text=Island+Kitchen'
+        },
+        {
+          id: 5,
+          category: 'bedroom',
+          categoryLabel: 'Bedrooms & Pooja',
+          title: 'Serene Master Suite & Wall Paneling',
+          location: 'Rajendranagar, Hyderabad',
+          specs: 'Fluted Teak Laminate · Upholstered Headboard · Floating Side Tables · Cove Ceiling',
+          desc: 'A tranquil bedroom retreat uniting warm wood fluting, soft cove lighting, and a custom study-cum-dressing niche built for effortless daily calm.',
+          image: 'https://images.unsplash.com/photo-1616594039964-ae9021a400a0?auto=format&fit=crop&w=900&q=85',
+          fallback: 'https://placehold.co/800x600/4A4A4D/FAF8F5?text=Master+Bedroom'
+        },
+        {
+          id: 6,
+          category: 'wardrobe',
+          categoryLabel: 'Wardrobes',
+          title: 'Minimalist Walk-In Dressing Studio',
+          location: 'Banjara Hills, Hyderabad',
+          specs: 'Warm Oak Veneer · Soft-Close Drawers · Full-Length Mirror Shutter · Bronze Handles',
+          desc: 'Bespoke walk-in closet designed for maximum organization with open display shelving, soft-velvet accessory drawers, and warm architectural spotlights.',
+          image: 'https://images.unsplash.com/photo-1558997519-83ea9252edf8?auto=format&fit=crop&w=900&q=85',
+          fallback: 'https://placehold.co/800x600/B58E5B/FAF8F5?text=Walk-In+Wardrobe'
+        }
+      ];
+
+      const portfolioGrid = document.getElementById('portfolio-grid');
+      const filterBtns = document.querySelectorAll('.filter-btn');
+
+      const renderPortfolio = (filter = 'all') => {
+        const items = filter === 'all'
+          ? portfolioProjects
+          : portfolioProjects.filter((p) => p.category === filter);
+
+        portfolioGrid.innerHTML = items.map((item) => `
+          <article
+            class="portfolio-card group bg-white rounded-3xl overflow-hidden border border-charcoal/8 shadow-soft hover:shadow-elevated transition-all duration-300 cursor-pointer flex flex-col"
+            data-id="${item.id}"
+            tabindex="0"
+            role="button"
+            aria-label="View project ${item.title}"
+          >
+            <div class="relative aspect-[4/3] overflow-hidden bg-sand">
+              <img
+                src="${item.image}"
+                onerror="this.onerror=null;this.src='${item.fallback}';"
+                alt="${item.title}"
+                class="portfolio-img w-full h-full object-cover"
+                loading="lazy"
+              />
+              <div class="absolute top-4 left-4">
+                <span class="px-3 py-1 rounded-full bg-white/90 backdrop-blur-sm text-charcoal-deep text-[11px] font-semibold shadow-sm">
+                  ${item.categoryLabel}
+                </span>
+              </div>
+              <div class="absolute inset-0 bg-charcoal-espresso/0 group-hover:bg-charcoal-espresso/30 transition-colors duration-300 flex items-center justify-center">
+                <span class="opacity-0 group-hover:opacity-100 translate-y-2 group-hover:translate-y-0 transition-all duration-300 px-4 py-2 rounded-full bg-white text-charcoal-deep text-xs font-semibold shadow-lg">
+                  View Details
+                </span>
+              </div>
+            </div>
+            <div class="p-6 flex-1 flex flex-col justify-between">
+              <div>
+                <p class="text-xs font-medium text-terracotta flex items-center gap-1">
+                  <span>●</span> <span>${item.location}</span>
+                </p>
+                <h3 class="font-serif text-2xl font-semibold text-charcoal-deep mt-1 group-hover:text-terracotta transition-colors">
+                  ${item.title}
+                </h3>
+                <p class="text-xs text-charcoal-muted mt-2 line-clamp-2">${item.specs}</p>
+              </div>
+            </div>
+          </article>
+        `).join('');
+
+        // Bind click & keyboard events for lightbox
+        portfolioGrid.querySelectorAll('.portfolio-card').forEach((card) => {
+          const openHandler = () => {
+            const project = portfolioProjects.find((p) => p.id === Number(card.dataset.id));
+            if (project) openLightbox(project);
+          };
+          card.addEventListener('click', openHandler);
+          card.addEventListener('keydown', (e) => {
+            if (e.key === 'Enter' || e.key === ' ') {
+              e.preventDefault();
+              openHandler();
+            }
+          });
+        });
+      };
+
+      filterBtns.forEach((btn) => {
+        btn.addEventListener('click', () => {
+          filterBtns.forEach((b) => {
+            b.classList.remove('active', 'bg-terracotta', 'text-white', 'shadow-terracotta');
+            b.classList.add('bg-white', 'text-charcoal', 'border', 'border-charcoal/12');
+          });
+          btn.classList.add('active', 'bg-terracotta', 'text-white', 'shadow-terracotta');
+          btn.classList.remove('bg-white', 'text-charcoal', 'border', 'border-charcoal/12');
+          renderPortfolio(btn.dataset.filter);
+        });
+      });
+
+      renderPortfolio('all');
+
+      // Lightbox Modal Controls
+      const lightbox = document.getElementById('lightbox-modal');
+      const lbClose = document.getElementById('lightbox-close');
+      const lbImg = document.getElementById('lightbox-img');
+      const lbCat = document.getElementById('lightbox-category');
+      const lbLoc = document.getElementById('lightbox-location');
+      const lbTitle = document.getElementById('lightbox-title');
+      const lbDesc = document.getElementById('lightbox-desc');
+      const lbSpecs = document.getElementById('lightbox-specs');
+      const lbWa = document.getElementById('lightbox-whatsapp');
+
+      const openLightbox = (project) => {
+        lbImg.src = project.image;
+        lbImg.alt = project.title;
+        lbImg.onerror = () => { lbImg.src = project.fallback; };
+        lbCat.textContent = project.categoryLabel;
+        lbLoc.textContent = project.location;
+        lbTitle.textContent = project.title;
+        lbDesc.textContent = project.desc;
+        lbSpecs.textContent = project.specs;
+        const msg = encodeURIComponent(`Hello SRK Interiors, I loved your "${project.title}" (${project.location}) design and would like a similar quote.`);
+        lbWa.href = `https://wa.me/919032444522?text=${msg}`;
+        lightbox.classList.remove('hidden');
+        lightbox.classList.add('flex');
+        document.body.style.overflow = 'hidden';
+      };
+
+      const closeLightbox = () => {
+        lightbox.classList.add('hidden');
+        lightbox.classList.remove('flex');
+        document.body.style.overflow = '';
+      };
+
+      lbClose.addEventListener('click', closeLightbox);
+      lightbox.addEventListener('click', (e) => {
+        if (e.target === lightbox) closeLightbox();
+      });
+      document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape' && !lightbox.classList.contains('hidden')) closeLightbox();
+      });
+
+      /* ------------------------------------------------------------------- */
+      /* 5. INTERACTIVE INTERIOR COST ESTIMATOR                              */
+      /* ------------------------------------------------------------------- */
+      const estimatorState = {
+        property: '2bhk',
+        scopes: new Set(['kitchen', 'wardrobes']),
+        tier: 'signature'
+      };
+
+      const propertyMultipliers = {
+        single: { label: 'Single Room', mult: 0.55, weeks: '2 – 3 Weeks' },
+        '2bhk': { label: '2 BHK Flat', mult: 1.0, weeks: '4 – 6 Weeks' },
+        '3bhk': { label: '3 BHK Flat', mult: 1.38, weeks: '6 – 8 Weeks' },
+        villa:  { label: '4 BHK / Villa', mult: 1.95, weeks: '8 – 12 Weeks' }
+      };
+
+      const scopeBaseCosts = {
+        kitchen:  { label: 'Modular Kitchen', base: 1.65 },
+        wardrobes:{ label: 'Bespoke Wardrobes', base: 1.85 },
+        tvunit:   { label: 'Marble TV & Crockery Unit', base: 0.95 },
+        fullhome: { label: 'Pooja Unit & False Ceiling', base: 1.15 }
+      };
+
+      const tierMultipliers = {
+        essential: { label: 'Essential Matte', mult: 0.85 },
+        signature: { label: 'Signature Acrylic', mult: 1.15 },
+        luxury:    { label: 'Luxury Veneer & Glass', mult: 1.52 }
+      };
+
+      const estSummaryLabel = document.getElementById('est-summary-label');
+      const estPriceRange = document.getElementById('est-price-range');
+      const estTimeline = document.getElementById('est-timeline');
+      const estWaBtn = document.getElementById('est-whatsapp-btn');
+      const estPrefillBtn = document.getElementById('est-prefill-btn');
+
+      let latestEstimateSummary = '';
+
+      const updateEstimator = () => {
+        const prop = propertyMultipliers[estimatorState.property];
+        const tier = tierMultipliers[estimatorState.tier];
+
+        let baseSum = 0;
+        const selectedNames = [];
+        estimatorState.scopes.forEach((key) => {
+          if (scopeBaseCosts[key]) {
+            baseSum += scopeBaseCosts[key].base;
+            selectedNames.push(scopeBaseCosts[key].label);
+          }
+        });
+
+        // Ensure at least a baseline if user unchecks all
+        if (baseSum === 0) {
+          estPriceRange.textContent = 'Select a Scope';
+          estSummaryLabel.textContent = `${prop.label} · ${tier.label}`;
+          estTimeline.textContent = '—';
+          return;
+        }
+
+        const minLakhs = Math.max(0.8, baseSum * prop.mult * tier.mult * 0.92);
+        const maxLakhs = minLakhs * 1.24;
+
+        const rangeStr = `₹${minLakhs.toFixed(1)}L – ₹${maxLakhs.toFixed(1)}L`;
+        estPriceRange.textContent = rangeStr;
+        estSummaryLabel.textContent = `${prop.label} · ${tier.label}`;
+        estTimeline.textContent = prop.weeks;
+
+        latestEstimateSummary = `Property: ${prop.label} | Scope: ${selectedNames.join(', ')} | Finish: ${tier.label} | Est. Budget: ${rangeStr}`;
+        const waText = encodeURIComponent(`Hello SRK Interiors, I used your website estimator:\n${latestEstimateSummary}\nI would like to schedule a free consultation.`);
+        estWaBtn.href = `https://wa.me/919032444522?text=${waText}`;
+      };
+
+      // Property Buttons
+      document.querySelectorAll('.est-prop-btn').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          document.querySelectorAll('.est-prop-btn').forEach((b) => {
+            b.classList.remove('active', 'border-terracotta', 'bg-terracotta', 'text-white', 'shadow-terracotta');
+            b.classList.add('border-white/15', 'text-alabaster/80');
+          });
+          btn.classList.add('active', 'border-terracotta', 'bg-terracotta', 'text-white', 'shadow-terracotta');
+          btn.classList.remove('border-white/15', 'text-alabaster/80');
+          estimatorState.property = btn.dataset.prop;
+          updateEstimator();
+        });
+      });
+
+      // Scope Checkboxes
+      document.querySelectorAll('.est-scope-cb').forEach((cb) => {
+        cb.addEventListener('change', () => {
+          const card = cb.closest('.est-scope-card');
+          if (cb.checked) {
+            estimatorState.scopes.add(cb.value);
+            card.classList.add('border-terracotta', 'bg-terracotta/15');
+            card.classList.remove('border-white/15', 'bg-white/[0.02]');
+          } else {
+            estimatorState.scopes.delete(cb.value);
+            card.classList.remove('border-terracotta', 'bg-terracotta/15');
+            card.classList.add('border-white/15', 'bg-white/[0.02]');
+          }
+          updateEstimator();
+        });
+      });
+
+      // Finish Tier Buttons
+      document.querySelectorAll('.est-tier-btn').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          document.querySelectorAll('.est-tier-btn').forEach((b) => {
+            b.classList.remove('active', 'border-terracotta', 'bg-terracotta/20');
+            b.classList.add('border-white/15');
+          });
+          btn.classList.add('active', 'border-terracotta', 'bg-terracotta/20');
+          btn.classList.remove('border-white/15');
+          estimatorState.tier = btn.dataset.tier;
+          updateEstimator();
+        });
+      });
+
+      // Prefill Contact Form Button
+      estPrefillBtn.addEventListener('click', () => {
+        const msgField = document.getElementById('client-message');
+        if (msgField && latestEstimateSummary) {
+          msgField.value = `Interested in an exact quote for:\n${latestEstimateSummary}`;
+        }
+        document.getElementById('contact').scrollIntoView({ behavior: 'smooth' });
+      });
+
+      updateEstimator();
+
+      /* ------------------------------------------------------------------- */
+      /* 6. CONSULTATION FORM SUBMISSION WITH CUSTOM CONFIRMATION MODAL      */
+      /* ------------------------------------------------------------------- */
+      const form = document.getElementById('consultation-form');
+      const successModal = document.getElementById('form-success-modal');
+      const successClose = document.getElementById('form-success-close');
+      const successText = document.getElementById('form-success-text');
+      const successWa = document.getElementById('form-success-wa');
+
+      form.addEventListener('submit', (e) => {
+        e.preventDefault();
+        const name = document.getElementById('client-name').value.trim();
+        const phone = document.getElementById('client-phone').value.trim();
+        const location = document.getElementById('client-location').value.trim() || 'Hyderabad';
+        const service = document.getElementById('client-service').value;
+        const message = document.getElementById('client-message').value.trim();
+
+        successText.textContent = `Thank you, ${name}! Our design team at Sri Radha Krishna Interiors has received your request for ${service} in ${location} and will contact you at ${phone} shortly.`;
+
+        const waMsg = encodeURIComponent(
+          `Hello SRK Interiors,\nName: ${name}\nPhone: ${phone}\nLocation: ${location}\nRequirement: ${service}\nNotes: ${message || 'Please call me to schedule a free consultation.'}`
+        );
+        successWa.href = `https://wa.me/919032444522?text=${waMsg}`;
+
+        successModal.classList.remove('hidden');
+        successModal.classList.add('flex');
+        form.reset();
+      });
+
+      const closeSuccessModal = () => {
+        successModal.classList.add('hidden');
+        successModal.classList.remove('flex');
+      };
+
+      successClose.addEventListener('click', closeSuccessModal);
+      successModal.addEventListener('click', (e) => {
+        if (e.target === successModal) closeSuccessModal();
+      });
+    })();
+  </script>
+</body>
+</html>
